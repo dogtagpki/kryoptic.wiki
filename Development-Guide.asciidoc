@@ -1,3 +1,4 @@
 = See Also =
 
-* link:https://src.fedoraproject.org/rpms/kryoptic[Fedora rpms/kryoptic]
+* link:https://copr.fedorainfracloud.org/coprs/g/pki/master/[@pki/master COPR Repository]
+* link:https://src.fedoraproject.org/rpms/kryoptic[rpms/kryoptic Fedora dist-git]
