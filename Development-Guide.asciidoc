@@ -1,5 +1,6 @@
 = See Also =
 
+* link:https://github.com/latchset/kryoptic[latchset/kryoptic]
 * link:https://copr.fedorainfracloud.org/coprs/g/pki/master/[@pki/master COPR Repository]
 * link:https://src.fedoraproject.org/rpms/kryoptic[rpms/kryoptic Fedora dist-git]
 * link:https://github.com/latchset/kryoptic/blob/2a3f4d7ab76a64f7436d35c014d76f53988ac7a3/src/object/certs.rs#L257-L264[Supported trust flags in Kryoptic]
