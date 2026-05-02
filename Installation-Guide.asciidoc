@@ -37,8 +37,8 @@ No slots.
 To create a token prepare a folder and create the configuration file:
 
 ----
-$ mkdir -p ~/.config/kryoptic
-$ cat > ~/.config/kryoptic/token.conf << EOF
+$ mkdir -p $HOME/.config/kryoptic
+$ cat > $HOME/.config/kryoptic/token.conf << EOF
 [[slots]]
 slot = 1
 dbtype = "sqlite"
@@ -127,7 +127,7 @@ $ modutil -nocertdb -list
 To remove a token remove the token folder:
 
 ----
-$ rm -rf /home/pkiuser/.config/kryoptic
+$ rm -rf $HOME/.config/kryoptic
 ----
 
 = See Also =
